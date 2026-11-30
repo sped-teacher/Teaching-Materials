@@ -71,3 +71,4 @@ description: 產生資源班國小數學的「複習上課單＋類題作業＋�
 ## 需要的東西
 
 Word（轉 PDF、算頁數）、Python 3.12＋`pip install python-docx pillow`、標楷體（`kaiu.ttf`，Windows 內建）。
+- **分數**：lib.run() 文字裡寫 `{3/4}` 會變成 Word 直式分數、`{2 1/3}` 是帶分數、`{□/7}` 是填空；不可以用斜線 a/b（老師規定）。範例：examples/4上南一期末（6-1～10-4，he.py 引導式課堂＋作業 7 次，xu.py 出版社題型＋變化題 7 份）。

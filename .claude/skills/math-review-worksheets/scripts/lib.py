@@ -48,7 +48,46 @@ def shade(el_pr, fill):
     el_pr.append(s)
 
 
+import re as _re
+from lxml import etree as _et
+_FRAC = _re.compile(r"\{(?:(\d+) )?([^/{}]+)/([^/{}]+)\}")
+_M = "http://schemas.openxmlformats.org/officeDocument/2006/math"
+_W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+
+
+def _mrun(parent, text, size, color):
+    r = _et.SubElement(parent, "{%s}r" % _M)
+    rpr = _et.SubElement(r, "{%s}rPr" % _W)
+    f = _et.SubElement(rpr, "{%s}rFonts" % _W)
+    for a in ("ascii", "hAnsi"): f.set("{%s}%s" % (_W, a), "Cambria Math")
+    if color is not None: _et.SubElement(rpr, "{%s}color" % _W).set("{%s}val" % _W, str(color))
+    if size:
+        for tag in ("sz", "szCs"): _et.SubElement(rpr, "{%s}%s" % (_W, tag)).set("{%s}val" % _W, str(int(size * 2)))
+    t = _et.SubElement(r, "{%s}t" % _M); t.text = text
+
+
+def frac(p, num, den, size=None, color=None):
+    """直式分數（Word 方程式 m:f）。老師：分數不可以用斜線 a/b。num 可以是「□」當空格"""
+    om = _et.SubElement(p._p, "{%s}oMath" % _M)
+    f = _et.SubElement(om, "{%s}f" % _M)
+    big = (size or 14) * 1.35   # 行內分數 Word 會縮小，放大一點才和課本一樣好讀
+    for tag, s in (("num", num), ("den", den)):
+        _mrun(_et.SubElement(f, "{%s}%s" % (_M, tag)), s, big, color)
+
+
 def run(p, text, bold=False, size=None, color=None, block=False):
+    """文字裡的 {3/4} 會變成直式分數，{2 1/3} 是帶分數（2 後面接直式分數）"""
+    if "{" in text and _FRAC.search(text):
+        first, pos = None, 0
+        for m in _FRAC.finditer(text):
+            if m.start() > pos:
+                r = run(p, text[pos:m.start()], bold, size, color, block); first = first or r
+            if m.group(1):   # 帶分數的整數部分和分數一樣大
+                r = run(p, m.group(1), bold, (size or 14) * 1.3, color, block); first = first or r
+            frac(p, m.group(2), m.group(3), size, color)
+            pos = m.end()
+        r = run(p, text[pos:], bold, size, color, block)
+        return first or r
     r = p.add_run(text)
     r.font.name = FONT
     r._element.get_or_add_rPr().get_or_add_rFonts().set(qn("w:eastAsia"), FONT)
