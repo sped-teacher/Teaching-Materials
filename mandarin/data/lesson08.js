@@ -545,7 +545,7 @@ window.LESSONS['08'] = {
     { id: 's3', fam: 'sheng', sentence: '農夫在牧場養了很多＿畜。', options: ['牲', '性', '姓'], hint: '牛、羊、豬，是「牛」字旁。' },
     { id: 'b1', fam: 'bu', sentence: '這個鬼故事好恐＿！', options: ['怖', '布'], hint: '心裡害怕，是「忄」字旁。' },
     { id: 'b2', fam: 'bu', sentence: '山上的瀑＿嘩啦嘩啦的流下來。', options: ['布', '怖'], hint: '瀑布，沒有加部首。' },
-    { id: 'z1', fam: 'zu', sentence: '老師請我當這一＿的組長。', options: ['組', '祖', '租'], hint: '一組一組綁在一起，是「糸」字旁。' },
+    { id: 'z1', fam: 'zu', sentence: '上課時，老師把我們分成四＿。', options: ['組', '祖', '租'], hint: '一組一組綁在一起，是「糸」字旁。' },
     { id: 'z2', fam: 'zu', sentence: '清明節時，我們回老家祭拜＿先。', options: ['祖', '組', '租'], hint: '和祭拜有關，是「礻」字旁。' },
     { id: 'z3', fam: 'zu', sentence: '這間房子要出＿，一個月五千元。', options: ['租', '組', '祖'], hint: '付租金，是「禾」字旁。' },
     { id: 'g1', fam: 'gong', sentence: '球隊努力進＿，終於得分了。', options: ['攻', '改'], hint: '攻擊、進攻，左邊是「工」。' },

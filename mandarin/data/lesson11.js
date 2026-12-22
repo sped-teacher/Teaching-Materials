@@ -516,7 +516,7 @@ window.LESSONS['11'] = {
     { id: 'q2', fam: 'qing', sentence: '這片農田有三公＿大。', options: ['頃', '傾'], hint: '公頃，沒有加部首。' },
     { id: 'l1', fam: 'liao', sentence: '下大雨時，爺爺帶我躲進獵＿。', options: ['寮', '療'], hint: '小房子，上面是「宀」。' },
     { id: 'l2', fam: 'liao', sentence: '生病了要趕快去醫院治＿。', options: ['療', '寮'], hint: '生病，是「疒」字旁。' },
-    { id: 'y1', fam: 'ying', sentence: '露營的晚上，大家圍著＿火唱歌。', options: ['營', '螢', '瑩'], hint: '露營，下面是「呂」。' },
+    { id: 'y1', fam: 'ying', sentence: '暑假時，我們全家去山上露＿。', options: ['營', '螢', '瑩'], hint: '露營，下面是「呂」。' },
     { id: 'y2', fam: 'ying', sentence: '夏天晚上，草叢裡有會發光的＿火蟲。', options: ['螢', '營', '瑩'], hint: '小蟲子，下面是「虫」。' },
     { id: 'y3', fam: 'ying', sentence: '葉子上的露珠晶＿剔透。', options: ['瑩', '營', '螢'], hint: '像玉一樣亮，下面是「玉」。' },
     { id: 's1', fam: 'sha', sentence: '媽媽在市場跟老闆＿價。', options: ['殺', '剎'], hint: '殺價，右邊是「殳」。' },

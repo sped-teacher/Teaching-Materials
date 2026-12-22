@@ -582,7 +582,7 @@ window.LESSONS['09'] = {
     { id: 'q2', fam: 'qu', sentence: '農夫用稻草人＿趕麻雀。', options: ['驅', '嶇', '軀', '區'], hint: '騎馬趕走，是「馬」字旁。' },
     { id: 'q3', fam: 'qu', sentence: '大象有龐大的身＿。', options: ['軀', '嶇', '驅', '區'], hint: '身體，是「身」字旁。' },
     { id: 'q4', fam: 'qu', sentence: '我們住在同一個地＿。', options: ['區', '嶇', '驅', '軀'], hint: '地區，沒有加部首。' },
-    { id: 'c1', fam: 'quan', sentence: '拳擊選手握緊＿頭。', options: ['拳', '券', '眷'], hint: '手握起來，下面是「手」。' },
+    { id: 'c1', fam: 'quan', sentence: '弟弟生氣的握緊＿頭。', options: ['拳', '券', '眷'], hint: '手握起來，下面是「手」。' },
     { id: 'c2', fam: 'quan', sentence: '媽媽用禮＿換了一盒蛋糕。', options: ['券', '拳', '眷'], hint: '用刀剪下的票，下面是「刀」。' },
     { id: 'c3', fam: 'quan', sentence: '畢業時，大家都很＿戀學校。', options: ['眷', '拳', '券'], hint: '一直看著捨不得，下面是「目」。' },
     { id: 't1', fam: 'tong', sentence: '她在比賽中得到一面＿牌。', options: ['銅', '桐'], hint: '金屬做的，是「金」字旁。' },
