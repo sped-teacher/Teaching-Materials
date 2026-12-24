@@ -1,0 +1,119 @@
+{
+  "lesson": "arcade",
+  "dir": "mandarin/arcade/images",
+  "_說明": "綜合複習遊戲的角色和道具（原創）。repo 根目錄執行：python mandarin/tools/gen_cards.py mandarin/arcade/tools/cards_arcade.json，再跑 python mandarin/arcade/tools/cutout.py 去白底。畫完看一遍有沒有字。",
+  "cards": [
+    {
+      "name": "主角",
+      "scene": "Only one character: a cheerful Taiwanese elementary school kid explorer wearing a small yellow backpack and a green cap, standing, full body, front view, waving one hand, alone in the center, no background scenery, no ground, no shadow."
+    },
+    {
+      "name": "木板",
+      "scene": "Only one object: a single sturdy wooden plank board for a rope bridge, horizontal, light brown wood grain, two small ropes tied at each end, isolated object in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "懸崖",
+      "scene": "Only one object: a small grassy cliff edge chunk seen from the side, green grass on top, brown rock below, a few small flowers, flat cut sides, isolated object in the center, no sky, no background scenery."
+    },
+    {
+      "name": "寶藏島",
+      "scene": "Only one object: a small round grassy island seen from the side with one palm tree and a small open treasure chest full of shining stars, isolated object in the center, no sea, no sky, no background scenery."
+    },
+    {
+      "name": "迷霧怪1",
+      "scene": "Only one character: a cute round fluffy fog cloud monster, light gray-blue, big sleepy eyes, tiny arms, mischievous smile, not scary, full body, alone in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "迷霧怪2",
+      "scene": "Only one character: a cute fluffy fog cloud monster, pale purple, shaped like a puffy ghost blob with one curl on top, big round eyes, sticking out tongue playfully, not scary, full body, alone in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "迷霧怪3",
+      "scene": "Only one character: a cute fluffy fog cloud monster, pale mint green, wide and flat like a pillow, small horns made of mist, grinning, not scary, full body, alone in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "迷霧怪4",
+      "scene": "Only one character: a cute fluffy fog cloud monster, pale pink, tall like a cotton candy swirl, holding a tiny umbrella, big eyes, giggling, not scary, full body, alone in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "迷霧怪5",
+      "scene": "Only one character: a cute fluffy fog cloud monster, pale yellow, round with little wing-like wisps, winking, not scary, full body, alone in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "霧大王",
+      "scene": "Only one character: a bigger cute fluffy fog cloud king monster, dark slate blue-gray, wearing a small golden crown, puffed cheeks, thick eyebrows, funny proud expression, not scary, full body, alone in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "主角_歡呼",
+      "scene": "Only one character: a cheerful Taiwanese elementary school boy explorer with short black hair, a green cap, a light blue T-shirt, khaki shorts, a small yellow backpack and white sneakers, jumping happily in the air with both arms raised high, big open smile, full body, side-front view, alone in the center, no background scenery, no ground, no shadow."
+    },
+    {
+      "name": "主角_緊張",
+      "scene": "Only one character: a cheerful Taiwanese elementary school boy explorer with short black hair, a green cap, a light blue T-shirt, khaki shorts, a small yellow backpack and white sneakers, losing balance and wobbling, leaning to one side with arms stretched out to balance, worried surprised face with a small sweat drop, full body, alone in the center, no background scenery, no ground, no shadow."
+    },
+    {
+      "name": "雲",
+      "scene": "Only one object: a single soft fluffy white cartoon cloud with light blue-gray shading underneath, isolated in the center, no sky color, no background scenery."
+    },
+    {
+      "name": "海鷗",
+      "scene": "Only one character: a small cute cartoon seagull flying with wings spread wide, side view, white and gray feathers, yellow beak, alone in the center, no background scenery, no shadow."
+    },
+    {
+      "name": "水花",
+      "scene": "Only one object: a cartoon water splash bursting upward with blue water droplets, like something just fell into a river, isolated in the center, no background scenery."
+    },
+    {
+      "name": "星星",
+      "scene": "Only one object: a small group of three shiny golden cartoon sparkle stars of different sizes, twinkling, isolated in the center, no background scenery."
+    },
+    {
+      "name": "霧氣",
+      "scene": "Only one object: a cartoon gust of thick gray-purple fog blowing sideways to the left, swirling puffs with motion lines, isolated in the center, no background scenery."
+    },
+    {
+      "name": "爆擊",
+      "scene": "Only one object: a cartoon comic impact burst explosion shape, bright yellow and orange spiky star burst with small white sparkles, isolated in the center, no background scenery, no text."
+    },
+    {
+      "name": "主角_跑步",
+      "scene": "Only one character: a Taiwanese elementary school boy explorer with short black hair, a green cap, a light blue T-shirt, khaki shorts, a small yellow backpack and white sneakers, seen from behind (back view), running forward away from the viewer, arms swinging, the yellow backpack visible on his back, full body, alone in the center, no background scenery, no ground, no shadow."
+    },
+    {
+      "name": "主角_絆倒",
+      "scene": "Only one character: a Taiwanese elementary school boy explorer with short black hair, a green cap, a light blue T-shirt, khaki shorts, a small yellow backpack and white sneakers, seen from behind (back view), tripping and stumbling forward with arms flailing, one foot lifted, a few small motion lines, full body, alone in the center, no background scenery, no ground, no shadow."
+    },
+    {
+      "name": "金牌",
+      "scene": "Only one object: a completely blank wide rounded rectangular shiny golden plaque badge with a thick darker gold rim and a smooth empty light-gold center area, nothing written or drawn on it, front view, isolated in the center, no background scenery."
+    },
+    {
+      "name": "樹叢",
+      "scene": "Only one object: a small round cartoon roadside tree with a bushy green crown and a short brown trunk, with a little green bush at its base, isolated in the center, no ground, no background scenery."
+    },
+    {
+      "name": "寶石",
+      "scene": "Only one object: a single shiny faceted cartoon gem jewel, bright turquoise blue with white sparkle highlights, isolated in the center, no background scenery."
+    },
+    {
+      "name": "終點",
+      "scene": "Only one object: a cheerful finish line arch made of colorful balloons in red, yellow, blue and green, with a checkered black-and-white ribbon hanging across the bottom, front view, completely blank with no letters, isolated in the center, no ground, no background scenery."
+    },
+    {
+      "name": "玩家2",
+      "scene": "Only one character: a cheerful Taiwanese elementary school girl explorer with black hair in two short pigtails, an orange cap, a pink T-shirt, navy shorts, a small purple backpack and white sneakers, standing, full body, front view, waving one hand, smiling, alone in the center, no background scenery, no ground, no shadow."
+    },
+    {
+      "name": "玩家2_歡呼",
+      "scene": "Only one character: a cheerful Taiwanese elementary school girl explorer with black hair in two short pigtails, an orange cap, a pink T-shirt, navy shorts, a small purple backpack and white sneakers, jumping happily in the air with both arms raised high, big open smile, full body, side-front view, alone in the center, no background scenery, no ground, no shadow."
+    },
+    {
+      "name": "獎盃",
+      "scene": "Only one object: a shiny golden trophy cup with two handles on a small dark wooden base, a few sparkles around it, completely blank with no letters or engraving, isolated in the center, no background scenery."
+    },
+    {
+      "name": "圓卡",
+      "scene": "Only one object: a completely blank round playing card seen from the front, cream-white center area, with a thin decorative border ring of small colorful dots and tiny leaves around the edge, nothing drawn in the middle, isolated in the center, no background scenery."
+    }
+  ]
+}

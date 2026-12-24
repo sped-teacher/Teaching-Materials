@@ -1909,9 +1909,12 @@
       tile.addEventListener('keydown', function (e) { if (e.key === 'Enter') location.hash = '#/lesson/' + l.id; });
       append(grid, tile);
     });
+    // 綜合複習遊戲（另一個頁面 arcade/；?u=1-6 是第 1～6 課）：句型搭橋、語詞打怪、錯字跑酷、語詞哆寶
+    groups[0].more = h('a', { class: 'review-banner arcade-banner', href: 'arcade/?u=1-6' }, '🎮 第 1～6 課綜合複習：句型搭橋・語詞打怪・錯字跑酷・語詞哆寶', h('span', { class: 'spacer' }), '去玩 →');
+    groups[1].more = h('a', { class: 'review-banner arcade-banner', href: 'arcade/' }, '🎮 第 7～12 課綜合複習：句型搭橋・語詞打怪・錯字跑酷・語詞哆寶', h('span', { class: 'spacer' }), '去玩 →');
     groups.forEach(function (g) {
       append(main, h('section', { class: 'exam-group' },
-        h('div', { class: 'exam-head' }, h('h2', {}, g.title), h('span', {}, g.sub), sayBtn(g.title + '，' + g.sub)), g.grid));
+        h('div', { class: 'exam-head' }, h('h2', {}, g.title), h('span', {}, g.sub), sayBtn(g.title + '，' + g.sub)), g.grid, g.more || null));
     });
   }
 

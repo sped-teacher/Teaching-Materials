@@ -800,3 +800,5 @@ details.pos-card[open] > summary::after { content: '－'; }
 @media (max-width: 640px) { .wh-board { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .wh-board .sort-col h4 { font-size: 22px; }
 .wh-say { margin-top: 14px; background: #FFF8E6; border: 2px solid #E8C56A; border-radius: 14px; padding: 10px 14px; font-size: 18px; line-height: 1.7; text-align: left; }
+/* 期末考範圍下面的「綜合複習遊戲」入口 */
+.arcade-banner { margin: 14px 0 0; background: #FFF6DE; border-color: #E9C46A; color: #7A5200; }

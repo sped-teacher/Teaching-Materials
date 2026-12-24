@@ -17,3 +17,11 @@ for (const name of ['index.html', 'guide.html', 'exam.html']) {
   const n = (after.match(/\?v=/g) || []).length;
   console.log(`${name}：${n} 個檔案 → v=${v}`);
 }
+// 綜合複習遊戲（arcade/）：../data/ 和自己資料夾的 js、css
+{
+  const f = join(ROOT, 'arcade', 'index.html');
+  const before = readFileSync(f, 'utf8');
+  const after = before.replace(/((?:src|href)=")((?:\.\.\/data\/)?[\w.-]+\.(?:js|css))(?:\?v=[^"]*)?"/g, `$1$2?v=${v}`+'"');
+  writeFileSync(f, after, 'utf8');
+  console.log(`arcade/index.html：${(after.match(/\?v=/g) || []).length} 個檔案 → v=${v}`);
+}

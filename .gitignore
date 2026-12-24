@@ -38,3 +38,4 @@ build/
 # 出卷題庫原稿（只放老師電腦；網站用加密後的 data/exam.enc.js）
 **/tools/exam/bank.json
 **/data/exam_plain.js
+mandarin/arcade/images/raw/
